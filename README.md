@@ -11,3 +11,7 @@ I set up this repo to learn how neural networks work from the ground up, using t
 | 05 ⭐ | [Transformers](05-Transformers) | Same power forecast | Transformer from scratch (attention, encoder/decoder, positional encoding), tuned with Optuna | Test MSE 0.45 |
 
 **Stack:** Python · NumPy · PyTorch · pandas · scikit-learn
+
+```bash
+pip install -r requirements.txt
+```
