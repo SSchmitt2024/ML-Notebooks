@@ -12,6 +12,9 @@ I set up this repo to learn how neural networks work from the ground up, using t
 
 **Stack:** Python · NumPy · PyTorch · pandas · scikit-learn
 
+Requires **Python 3.13** (gensim doesn't support 3.14 yet).
+
 ```bash
+python3.13 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
